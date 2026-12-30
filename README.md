@@ -42,8 +42,8 @@ I'm a Computer Science student based in Islamabad, Pakistan, passionate about bu
 
 ### 📊 GitHub Stats
 
-![Rafay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rafaytariq-dev&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rafaytariq-dev&layout=compact&theme=tokyonight&hide_border=true)
+![Rafay's GitHub Stats](https://github-stats-extended.vercel.app/api?username=rafaytariq-dev&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rafaytariq-dev&layout=compact&theme=tokyonight&hide_border=true)
 ![GitHub Streak](https://streak-stats.demolab.com?user=rafaytariq-dev&theme=tokyonight&hide_border=true)
 
 ---
