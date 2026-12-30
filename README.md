@@ -3,7 +3,7 @@
 **Computer Science Student @ Air University | Cloud, DevOps & Applied AI | Community Builder**
 
 [![ImagineArt Top 50 Certified](https://oss.imagine.art/badge/rafaytariq-dev.svg)](https://oss.imagine.art/cert/IA-2026-T50-21022C1F)
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/muhammad-rafay-tariq/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-rafay-tariq/)
 
 I'm a Computer Science student based in Islamabad, Pakistan, passionate about building meaningful software at the intersection of **Cloud Computing, DevOps automation, and Generative AI**. Alongside hands-on development, I love bringing developers together—having served as **Lead Organizer for Google Developer Groups on Campus (GDGoC)** and **Vice President of Microsoft Learn Student Ambassadors (MLSA)** at Air University.
 
@@ -42,10 +42,11 @@ I'm a Computer Science student based in Islamabad, Pakistan, passionate about bu
 
 ### 📊 GitHub Stats
 
-![Rafay's GitHub Stats](https://vercel.app)
-![Top Languages](https://vercel.app)
+![Rafay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rafaytariq-dev&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rafaytariq-dev&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=rafaytariq-dev&theme=tokyonight&hide_border=true)
 
 ---
 
 ### 🤝 Let's Connect
-Whether you want to collaborate on **Cloud/DevOps tooling, RAG systems, or community tech initiatives**, feel free to reach out on [LinkedIn](https://linkedin.com)!
+Whether you want to collaborate on **Cloud/DevOps tooling, RAG systems, or community tech initiatives**, feel free to reach out on [LinkedIn](https://www.linkedin.com/in/muhammad-rafay-tariq/)!
