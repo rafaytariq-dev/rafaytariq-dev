@@ -2,8 +2,8 @@
 
 **Computer Science Student @ Air University | Cloud, DevOps & Applied AI | Community Builder**
 
-[![ImagineArt Top 50 Certified](https://imagine.art)](https://imagine.art)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![ImagineArt Top 50 Certified](https://oss.imagine.art/badge/rafaytariq-dev.svg)](https://oss.imagine.art/cert/IA-2026-T50-21022C1F)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/muhammad-rafay-tariq/)
 
 I'm a Computer Science student based in Islamabad, Pakistan, passionate about building meaningful software at the intersection of **Cloud Computing, DevOps automation, and Generative AI**. Alongside hands-on development, I love bringing developers together—having served as **Lead Organizer for Google Developer Groups on Campus (GDGoC)** and **Vice President of Microsoft Learn Student Ambassadors (MLSA)** at Air University.
 
